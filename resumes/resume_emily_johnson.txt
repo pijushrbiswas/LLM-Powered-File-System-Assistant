@@ -1,0 +1,20 @@
+EMILY JOHNSON
+emily.johnson@example.com | (555) 010-1006 | Chicago, IL
+Product Manager - 6 years of experience
+
+SUMMARY
+Product manager for B2B SaaS with a track record of launching analytics products.
+
+SKILLS
+Product strategy, Roadmapping, User research, SQL, Jira, Amplitude, Agile/Scrum
+
+EXPERIENCE
+Senior Product Manager, Ledgerly (2021 - Present)
+- Launched self-serve analytics dashboard used by 3,000+ customers.
+- Grew net revenue retention from 104% to 117% through pricing tier redesign.
+
+Product Manager, Brightpath Learning (2018 - 2021)
+- Led mobile app relaunch; app store rating improved from 3.1 to 4.6.
+
+EDUCATION
+MBA, University of Chicago Booth School of Business (2018)

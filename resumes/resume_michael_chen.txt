@@ -1,0 +1,20 @@
+MICHAEL CHEN
+michael.chen@example.com | (555) 010-1005 | New York, NY
+DevOps / Site Reliability Engineer - 7 years of experience
+
+SUMMARY
+SRE focused on reliability, observability and infrastructure as code.
+
+SKILLS
+Terraform, Ansible, Kubernetes, AWS, GCP, Prometheus, Grafana, Bash, Go, Python scripting
+
+EXPERIENCE
+Site Reliability Engineer, Lumen Finance (2020 - Present)
+- Raised platform availability from 99.5% to 99.95% via SLOs and automated failover.
+- Codified all infrastructure in Terraform across 3 AWS regions.
+
+Systems Engineer, MetroNet (2017 - 2020)
+- Managed Linux fleet of 800 servers; wrote Bash and Python automation for patching.
+
+EDUCATION
+B.S. Information Technology, Rutgers University (2017)
