@@ -99,11 +99,3 @@ Claude often asks for several tools at once, for example one `search_in_file` pe
 
 The default model is `claude-opus-5-5`. API errors (bad key, rate limits, network) are caught and shown as readable messages.
 
-## Demo video script (2–3 min)
-
-1. **(0:00–0:20)** Show the repo layout and the `resumes/` folder with mixed PDF/DOCX/TXT files.
-2. **(0:20–0:40)** Briefly show `fs_tools.py` tool signatures and the `TOOLS` schemas in `llm_file_assistant.py`.
-3. **(0:40–1:10)** Run `python llm_file_assistant.py` → *"Read all resumes in the resumes folder"* and point out the `list_files` call and then the parallel `read_file` calls.
-4. **(1:10–1:40)** *"Find resumes mentioning Python experience"*: point out the `search_in_file` calls and the context snippets in the answer.
-5. **(1:40–2:20)** *"Create a summary file for resume_john_doe.pdf"*: `list_files` → `read_file` → `write_file`, then `cat summaries/resume_john_doe_summary.md`.
-6. **(2:20–2:45)** Error handling: *"Read resumes/nobody.pdf"* or *"Read ../../etc/hosts"*. Show the tool returning `success: false` and the model explaining it.
